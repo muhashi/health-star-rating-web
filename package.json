@@ -8,13 +8,13 @@
 		"preview": "vite preview"
 	},
 	"devDependencies": {
-		"@sveltejs/adapter-static": "^3.0.10",
-		"@sveltejs/kit": "^2.70.3",
-		"carbon-components-svelte": "^0.112.1",
-		"carbon-icons-svelte": "^13.16.0",
-		"svelte": "^5.57.1",
+		"@sveltejs/adapter-static": "^4.0.2",
+		"@sveltejs/kit": "^3.7.0",
+		"carbon-components-svelte": "^0.114.15",
+		"carbon-icons-svelte": "^13.18.2",
+		"svelte": "^5.63.0",
 		"svelte-star-rating": "^2.0.1",
-		"vite": "^8.3.1"
+		"vite": "^8.4.6"
 	},
 	"type": "module",
 	"dependencies": {
